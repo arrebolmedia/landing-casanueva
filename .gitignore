@@ -30,6 +30,10 @@ yarn-error.log*
 # vercel
 .vercel
 
+# large archives
+*.zip
+*.rar
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
