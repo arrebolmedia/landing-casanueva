@@ -73,6 +73,12 @@ export default function SectionExperience() {
   }
 
   const { title, subtitle, cta, phases } = content[language]
+  const whatsappNumber = '527773529395'
+  const whatsappMessage = encodeURIComponent(
+    language === 'es'
+      ? 'Hola, visité el sitio web de Casanueva by Las Mañanitas y me gustaría recibir más información.'
+      : "Hello, I visited the Casanueva by Las Mañanitas website and I'd love to receive more information."
+  )
 
   return (
     <section id="experiencia" className="py-24 lg:py-32 bg-stone-50">
@@ -115,7 +121,9 @@ export default function SectionExperience() {
         {/* CTA */}
         <div className="text-center">
           <a
-            href="#contacto"
+            href={`https://wa.me/${whatsappNumber}?text=${whatsappMessage}`}
+            target="_blank"
+            rel="noopener noreferrer"
             className="inline-block border-2 border-olive-600 text-olive-700 px-8 py-3 rounded hover:bg-olive-600 hover:text-white transition-all duration-300 font-sans font-medium"
           >
             {cta}

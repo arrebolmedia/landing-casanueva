@@ -39,7 +39,6 @@ export default function HeroEditorial() {
           muted
           playsInline
           className="md:hidden w-full h-full object-cover"
-          poster="/images/casanueva/hero-poster.jpg"
         >
           <source src="/videos/Editorial_2.2_compressed.mp4" type="video/mp4" />
         </video>
@@ -51,7 +50,6 @@ export default function HeroEditorial() {
           muted
           playsInline
           className="hidden md:block w-full h-full object-cover"
-          poster="/images/casanueva/hero-poster.jpg"
         >
           <source src="/videos/Editorial_Wedding_Video_compressed.mp4" type="video/mp4" />
         </video>

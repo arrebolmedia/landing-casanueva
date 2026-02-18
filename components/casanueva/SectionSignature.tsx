@@ -32,6 +32,12 @@ export default function SectionSignature() {
   }
 
   const { title, paragraphs, quote, cta } = content[language]
+  const whatsappNumber = '527773529395'
+  const whatsappMessage = encodeURIComponent(
+    language === 'es'
+      ? 'Hola, visité el sitio web de Casanueva by Las Mañanitas y me gustaría recibir más información.'
+      : "Hello, I visited the Casanueva by Las Mañanitas website and I'd love to receive more information."
+  )
   const handleLoadedMetadata = (event: SyntheticEvent<HTMLVideoElement>) => {
     const video = event.currentTarget
     const startTime = Math.max(0, video.duration - LOOP_WINDOW_SECONDS)
@@ -82,7 +88,9 @@ export default function SectionSignature() {
           {/* CTA */}
           <div className="pt-8">
             <a
-              href="#contacto"
+              href={`https://wa.me/${whatsappNumber}?text=${whatsappMessage}`}
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-block bg-olive-600 hover:bg-olive-700 text-white px-8 py-3 rounded transition-all duration-300 font-sans font-medium"
             >
               {cta}
